@@ -354,6 +354,7 @@ bypass_bluetooth_service = [
   "bluetooth_hdi_adapter",
   "btipc_static",
   "btipc_service",
+  "bt_vendor_service",
 ]
 
 #device_security_level : //base/security/device_security_level
