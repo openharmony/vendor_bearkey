@@ -342,6 +342,12 @@ bypass_bluetooth = [
   "hid",
   "pan",
   "socket",
+  "btservice",
+  "feature_flags_static",
+  "btservice_static",
+  "btpbap_pse_static",
+  "bluetooth_server_static",
+  "fuzztest_utils_static",
 ]
 
 # bluetoth_service : //foundation/communication/bluetooth_service
