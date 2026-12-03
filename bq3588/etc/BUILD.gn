@@ -74,6 +74,12 @@ ohos_prebuilt_etc("ueventd.config") {
   part_name = "product_bq3588"
 }
 
+ohos_prebuilt_etc("custom_param") {
+  source = "./param/phone.para"
+  relative_install_dir = "param"
+  part_name = "product_bq3588"
+}
+
 group("product_etc_conf") {
   deps = [
     ":para_for_chip_prod",
@@ -83,5 +89,6 @@ group("product_etc_conf") {
     ":group",
     ":ril.para",
     ":ueventd.config",
+    ":custom_param"
   ]
 }
