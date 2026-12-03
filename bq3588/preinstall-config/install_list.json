@@ -81,6 +81,22 @@
             "removable" : false
         },
         {
+            "app_dir" : "/system/app/com.ohos.callsetting",
+            "removable" : false
+        },
+        {
+            "app_dir" : "/system/app/com.ohos.emergencycommunication",
+            "removable" : false
+        },
+        {
+            "app_dir" : "/system/app/com.ohos.communicationsetting",
+            "removable" : false
+        },
+        {
+            "app_dir" : "/system/app/com.ohos.callrecorder",
+            "removable" : false
+        },
+        {
             "app_dir" : "/system/app/com.ohos.mms",
             "removable" : false
         },
@@ -215,6 +231,82 @@
         {
             "app_dir": "/system/app/com.ohos.security.privacycenter",
             "removable": true
+        },
+        {
+            "app_dir": "/system/app/com.ohos.filemanager",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/SceneBoard",
+            "removable": false
+        },
+		{
+            "app_dir": "/system/app/com.ohos.floatingnavigation",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.intelligentscene",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.certmanager",
+            "removable": true
+        },
+		{
+            "app_dir": "/system/app/com.ohos.numberidentityability",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.clock",
+            "removable": true
+        },
+        {
+            "app_dir": "/system/app/PortalLogin",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.hmos.mediacontroller",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.preview_system_app",
+            "removable": false
+        },
+          {
+            "app_dir": "/system/app/com.ohos.harmonykey",
+            "removable": true
+        },
+        {
+            "app_dir": "/system/app/com.ohos.calendar",
+            "removable": true
+        },
+        {
+            "app_dir": "/system/app/com.ohos.simcardmanagement",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.tips",
+            "removable": true
+        },
+        {
+            "app_dir": "/system/app/com.ohos.soundrecorder",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.startup_guide",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.players",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.browser",
+            "removable": false
+        },
+        {
+            "app_dir": "/system/app/com.ohos.screenrecorder",
+            "removable": false
         }
     ]
 }
